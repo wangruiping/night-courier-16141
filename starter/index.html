@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>夜航信使 · 起始场景</title>
+<style>body{color:#fff;background:#081e2d}canvas{max-width:100%}</style>
+<script src="../game/phaser.min.js"></script><script src="maps.js"></script>
+<script>
+class Port extends Phaser.Scene{
+ create(){
+  this.sceneIndex=0
+  this.add.text(48,36,"NIGHT COURIER    /    1 · 2 · 3",{fontSize:'22px',color:'#FFCF6A'})
+  this.grid=this.add.text(48,126,'',{fontSize:'38px',color:'#6CF4CD',lineSpacing:7})
+  this.titleLabel=this.add.text(48,76,'',{fontFamily:'sans-serif',fontSize:'23px'})
+  this.map(0)
+  this.input.keyboard.on('keydown',e=>{if(['1','2','3'].includes(e.key))this.map(Number(e.key)-1)})
+ }
+ map(i){this.sceneIndex=i;this.grid.setText(window.maps[i].map.join('\n'));this.titleLabel.setText(window.maps[i].title)}
+ // TODO implement R1–R6 in the brief. No solution logic is used by this scene.
+}
+new Phaser.Game({type:Phaser.CANVAS,width:720,height:520,backgroundColor:'#102d42',scene:Port,banner:false})
+</script></html>

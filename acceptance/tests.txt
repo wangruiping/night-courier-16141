@@ -1,0 +1,112 @@
+TAP version 13
+# Subtest: 公开操作序列逐步通关 旧灯港
+ok 1 - 公开操作序列逐步通关 旧灯港
+  ---
+  duration_ms: 5.985917
+  type: 'test'
+  ...
+# Subtest: 独立枚举最短步数和防绕过检测 旧灯港
+ok 2 - 独立枚举最短步数和防绕过检测 旧灯港
+  ---
+  duration_ms: 4.705083
+  type: 'test'
+  ...
+# Subtest: 格子点击坐标往返 旧灯港
+ok 3 - 格子点击坐标往返 旧灯港
+  ---
+  duration_ms: 0.202417
+  type: 'test'
+  ...
+# Subtest: 公开操作序列逐步通关 风琴水闸
+ok 4 - 公开操作序列逐步通关 风琴水闸
+  ---
+  duration_ms: 4.708958
+  type: 'test'
+  ...
+# Subtest: 独立枚举最短步数和防绕过检测 风琴水闸
+ok 5 - 独立枚举最短步数和防绕过检测 风琴水闸
+  ---
+  duration_ms: 7.600041
+  type: 'test'
+  ...
+# Subtest: 格子点击坐标往返 风琴水闸
+ok 6 - 格子点击坐标往返 风琴水闸
+  ---
+  duration_ms: 0.077542
+  type: 'test'
+  ...
+# Subtest: 公开操作序列逐步通关 潮眼哨所
+ok 7 - 公开操作序列逐步通关 潮眼哨所
+  ---
+  duration_ms: 7.365833
+  type: 'test'
+  ...
+# Subtest: 独立枚举最短步数和防绕过检测 潮眼哨所
+ok 8 - 独立枚举最短步数和防绕过检测 潮眼哨所
+  ---
+  duration_ms: 13.799291
+  type: 'test'
+  ...
+# Subtest: 格子点击坐标往返 潮眼哨所
+ok 9 - 格子点击坐标往返 潮眼哨所
+  ---
+  duration_ms: 0.362625
+  type: 'test'
+  ...
+# Subtest: 失败冻结与撤回后的安全分支
+ok 10 - 失败冻结与撤回后的安全分支
+  ---
+  duration_ms: 0.7605
+  type: 'test'
+  ...
+# Subtest: 箱子能挡光，水闸先关后开，未集齐无法离港
+ok 11 - 箱子能挡光，水闸先关后开，未集齐无法离港
+  ---
+  duration_ms: 0.110875
+  type: 'test'
+  ...
+# Subtest: 被阻挡不推进时间，等待推进一拍，8 拍复位
+ok 12 - 被阻挡不推进时间，等待推进一拍，8 拍复位
+  ---
+  duration_ms: 0.603625
+  type: 'test'
+  ...
+# Subtest: R1 起始工程与成品三关的地形、灯塔、初始相位完全一致
+ok 13 - R1 起始工程与成品三关的地形、灯塔、初始相位完全一致
+  ---
+  duration_ms: 0.364542
+  type: 'test'
+  ...
+# Subtest: R4 R6 说明书的路线、等待和中途状态均可复现
+ok 14 - R4 R6 说明书的路线、等待和中途状态均可复现
+  ---
+  duration_ms: 0.204083
+  type: 'test'
+  ...
+# Subtest: R2 R3 R5 同一事件只走一步，失败冻结，撤回恢复完整状态
+ok 15 - R2 R3 R5 同一事件只走一步，失败冻结，撤回恢复完整状态
+  ---
+  duration_ms: 2.938208
+  type: 'test'
+  ...
+# Subtest: R4 R5 撤回压板、收集与通关，重玩和三关循环
+ok 16 - R4 R5 撤回压板、收集与通关，重玩和三关循环
+  ---
+  duration_ms: 0.771708
+  type: 'test'
+  ...
+# Subtest: R5 减少动态效果时不创建移动补间，规则结果保持一致
+ok 17 - R5 减少动态效果时不创建移动补间，规则结果保持一致
+  ---
+  duration_ms: 0.609833
+  type: 'test'
+  ...
+1..17
+# tests 17
+# suites 0
+# pass 17
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 126.007084
